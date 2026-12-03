@@ -1,18 +1,26 @@
 <div align="center">
-  <img src="https://githubusercontent.com" alt="R-GerVex Imperial Banner" width="100%" />
+
+```text
+╔══════════════════════════════════════════════════════════════════╗
+║                         R - G E R V E X                          ║
+║           INFORMATION SECURITY  //  SYSTEM AUTOMATION            ║
+║                   "Si vis pacem, para bellum"                    ║
+╚══════════════════════════════════════════════════════════════════╝
+```
+
 </div>
 
-<br/>
+---
 
-### 🏛️ DE ME // ABOUT THE ARCHITECT
+### 🏛️ DE ME // ABOUT
 
-> *"In the digital realm, security is forged before the siege begins."*
+> *"In the digital realm, security is built before the siege begins."*
 
-Greetings, visitor. I am **Roman (`R-GerVex`)**, an Information Security & Automation specialist. Just as Roman engineers built enduring fortifications and infrastructure, I design resilient scripts, defensive utilities, and system tools.
+Greetings. I am **Roman (`R-GerVex`)**, a specialist focused on Information Security and System Automation. Like Roman engineers who built reliable infrastructure and fortifications, I focus on writing clean, predictable scripts and defensive utilities.
 
-- 🛡️ **Primary Directive:** Developing practical security tools — from intrusion log analyzers to file integrity monitors.
-- ⚙️ **Engineering:** Writing clean code in **Python** & **C++**, hardening **Linux** systems, and crafting 3D assets in **Blender**.
-- 📜 **Core Principle:** Complete understanding of how systems operate beneath the surface.
+- 🛡️ **Focus:** Log forensics, intrusion detection, system hardening, and local security tools.
+- ⚙️ **Engineering:** Developing practical utilities in **Python** & **C++**, configuring **Linux** environments, and creating 3D assets in **Blender**.
+- 📜 **Approach:** Understanding how systems work at a low level rather than relying on black-box tools.
 
 ---
 
@@ -26,21 +34,24 @@ Greetings, visitor. I am **Roman (`R-GerVex`)**, an Information Security & Autom
 
 ---
 
-### 🦅 ACTIVE CAMPAIGNS // ROADMAP
+### 🦅 CAMPAIGNS // PROJECT ROADMAP
 
-- `[██████████] 100%` — **SSH Bruteforce Analyzer** *(Python, SQLite, HTML Reporting)*
-- `[██████████] 100%` — **8GB VRAM System Optimizer** *(Windows Memory & Process Tuning)*
-- `[███░░░░░░░]  30%` — **R-GerVex Web Portfolio** *(HTML5, CSS3, Vanilla JS)*
-- `[░░░░░░░░░░]   0%` — **SecureVault** *(AES-256 Password & File Encryption)*
-- `[░░░░░░░░░░]   0%` — **SysGuard-FIM** *(C++ Real-Time File Integrity Monitor)*
+| Status | Project | Scope & Stack |
+| :--- | :--- | :--- |
+| `DEPLOYED` | **SSH Bruteforce Analyzer** | Linux `auth.log` parsing, SQLite analytics, HTML incident reports (`Python`) |
+| `DEPLOYED` | **8GB VRAM System Optimizer** | Memory & NVMe paging optimization for constrained GPUs (`Batchfile`) |
+| `BUILDING` | **R-GerVex Web Portfolio** | Personal portfolio & project hub (`HTML5`, `CSS3`, `JavaScript`) |
+| `PLANNED` | **SecureVault** | Local password & file encryption manager (`Python`, `AES-256`, `SQLite`) |
+| `PLANNED` | **SysGuard-FIM** | Real-time file integrity monitor (`C++`, `SHA-256`, `OS API`) |
+| `PLANNED` | **NetSentinel** | Network scanner & intrusion dashboard (`Python`, `MySQL`, `HTML/CSS`) |
 
 ---
 
-### 📡 LEGION CHANNELS // CONNECT
+### 📡 CHANNELS // CONNECT
 
-- 🌐 **Portfolio Website:** [r-gervex.github.io](https://github.io) *(In Development)*
+- 🌐 **Portfolio:** [r-gervex.github.io](https://github.io) *(In development)*
 - 💻 **GitHub:** [@R-GerVex](https://github.com)
 
 <div align="center">
-  <sub><i>"Per aspera ad astra" — Engineered with discipline by R-GerVex</i></sub>
+  <sub><i>"Per aspera ad astra" — R-GerVex</i></sub>
 </div>
