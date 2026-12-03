@@ -1,42 +1,46 @@
-<svg width="850" height="180" viewBox="0 0 850 180" xmlns="http://w3.org">
-  <defs>
-    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#AA8220"/>
-      <stop offset="50%" stop-color="#F3D06B"/>
-      <stop offset="100%" stop-color="#AA8220"/>
-    </linearGradient>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#141416"/>
-      <stop offset="100%" stop-color="#0B0B0D"/>
-    </linearGradient>
-  </defs>
+<div align="center">
+  <img src="./banner.svg" alt="R-GerVex Imperial Banner" width="100%" />
+</div>
 
-  <!-- Background & Double Imperial Border -->
-  <rect width="850" height="180" rx="8" fill="url(#bgGrad)" stroke="#D4AF37" stroke-width="2"/>
-  <rect x="8" y="8" width="834" height="164" rx="4" fill="none" stroke="#8B0000" stroke-width="1.5" stroke-dasharray="6 3"/>
+<br/>
 
-  <!-- Corner Ornaments -->
-  <path d="M 16 28 L 16 16 L 28 16" fill="none" stroke="#D4AF37" stroke-width="2"/>
-  <path d="M 834 28 L 834 16 L 822 16" fill="none" stroke="#D4AF37" stroke-width="2"/>
-  <path d="M 16 152 L 16 164 L 28 164" fill="none" stroke="#D4AF37" stroke-width="2"/>
-  <path d="M 834 152 L 834 164 L 822 164" fill="none" stroke="#D4AF37" stroke-width="2"/>
+### 🏛️ DE ME // ABOUT THE ARCHITECT
 
-  <!-- Main Engraved Title -->
-  <text x="425" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="bold" fill="url(#goldGrad)" text-anchor="middle" letter-spacing="8">
-    R-GERVEX
-  </text>
+> *"In the digital realm, security is forged before the siege begins."*
 
-  <!-- Divider Line -->
-  <line x1="220" y1="96" x2="630" y2="96" stroke="#8B0000" stroke-width="1.5"/>
-  <polygon points="425,91 430,96 425,101 420,96" fill="#D4AF37"/>
+Greetings, visitor. I am **Roman (`R-GerVex`)**, an Information Security & Automation specialist. Just as Roman engineers built enduring fortifications and infrastructure, I design resilient scripts, defensive utilities, and system tools.
 
-  <!-- Subtitle -->
-  <text x="425" y="125" font-family="'Courier New', monospace" font-size="14" fill="#CCCCCC" text-anchor="middle" letter-spacing="3">
-    INFORMATION SECURITY // SYSTEM AUTOMATION
-  </text>
+- 🛡️ **Primary Directive:** Developing practical security tools — from intrusion log analyzers to file integrity monitors.
+- ⚙️ **Engineering:** Writing clean code in **Python** & **C++**, hardening **Linux** systems, and crafting 3D assets in **Blender**.
+- 📜 **Core Principle:** Complete understanding of how systems operate beneath the surface.
 
-  <!-- Latin Motto -->
-  <text x="425" y="150" font-family="Georgia, serif" font-size="11" font-style="italic" fill="#D4AF37" text-anchor="middle" letter-spacing="2">
-    SI VIS PACEM, PARA BELLUM
-  </text>
-</svg>
+---
+
+### ⚔️ ARSENAL // TECHNICAL STACK
+
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Core Languages** | `Python` • `C++` • `SQL (MySQL / SQLite)` • `Batch` |
+| **Security & OS** | `Linux Hardening` • `Cryptography (AES / SHA-256)` • `Log Forensics` • `Network Analysis` |
+| **Web & 3D** | `HTML5` • `CSS3` • `JavaScript` • `Blender` • `Git` |
+
+---
+
+### 🦅 ACTIVE CAMPAIGNS // ROADMAP
+
+- `[██████████] 100%` — **SSH Bruteforce Analyzer** *(Python, SQLite, HTML Reporting)*
+- `[██████████] 100%` — **8GB VRAM System Optimizer** *(Windows Memory & Process Tuning)*
+- `[███░░░░░░░]  30%` — **R-GerVex Web Portfolio** *(HTML5, CSS3, Vanilla JS)*
+- `[░░░░░░░░░░]   0%` — **SecureVault** *(AES-256 Password & File Encryption)*
+- `[░░░░░░░░░░]   0%` — **SysGuard-FIM** *(C++ Real-Time File Integrity Monitor)*
+
+---
+
+### 📡 LEGION CHANNELS // CONNECT
+
+- 🌐 **Portfolio Website:** [r-gervex.github.io](https://github.io) *(In Development)*
+- 💻 **GitHub:** [@R-GerVex](https://github.com)
+
+<div align="center">
+  <sub><i>"Per aspera ad astra" — Engineered with discipline by R-GerVex</i></sub>
+</div>
