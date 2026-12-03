@@ -14,7 +14,7 @@
 Information Security and System Automation specialist. Focused on building practical defensive utilities, log analysis tools, and system optimization scripts.
 
 - **Focus:** Log forensics, intrusion detection, system hardening, and local security tools.
-- **Engineering:** Writing clean code in **Python** and **C++**, configuring **Linux** environments, and creating 3D assets in **Blender**.
+- **Engineering:** Writing clean code in **Python** and **C++**, configuring **Linux** environments, and building web interfaces.
 - **Approach:** Understanding system internals at a low level rather than relying on black-box solutions.
 
 ---
@@ -25,7 +25,7 @@ Information Security and System Automation specialist. Focused on building pract
 | :--- | :--- |
 | **Core Languages** | `Python` • `C++` • `SQL (MySQL / SQLite)` • `Batch` |
 | **Security & OS** | `Linux Hardening` • `Cryptography (AES / SHA-256)` • `Log Forensics` • `Network Analysis` |
-| **Web & 3D** | `HTML5` • `CSS3` • `JavaScript` • `Blender` • `Git` |
+| **Web & Tools** | `HTML5` • `CSS3` • `JavaScript` • `Git` |
 
 ---
 
