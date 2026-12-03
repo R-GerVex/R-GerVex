@@ -44,5 +44,5 @@ Information Security and System Automation specialist. Focused on building pract
 
 ### CONNECT
 
-- **Portfolio:** [r-gervex.github.io](https://github.io) *(In development)*
+- **Portfolio:** [r-gervex.github.io](https://r-gervex.github.io) *(In development)*
 - **GitHub:** [@R-GerVex](https://github.com)
