@@ -1,77 +1,42 @@
-<!-- Roman Cyber-Defense Header -->
-<div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</div>
+<svg width="850" height="180" viewBox="0 0 850 180" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#AA8220"/>
+      <stop offset="50%" stop-color="#F3D06B"/>
+      <stop offset="100%" stop-color="#AA8220"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141416"/>
+      <stop offset="100%" stop-color="#0B0B0D"/>
+    </linearGradient>
+  </defs>
 
-<p align="center">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+  <!-- Background & Double Imperial Border -->
+  <rect width="850" height="180" rx="8" fill="url(#bgGrad)" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="8" y="8" width="834" height="164" rx="4" fill="none" stroke="#8B0000" stroke-width="1.5" stroke-dasharray="6 3"/>
 
----
+  <!-- Corner Ornaments -->
+  <path d="M 16 28 L 16 16 L 28 16" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M 834 28 L 834 16 L 822 16" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M 16 152 L 16 164 L 28 164" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M 834 152 L 834 164 L 822 164" fill="none" stroke="#D4AF37" stroke-width="2"/>
 
-### 🏛️ DE ME // ABOUT THE ARCHITECT
+  <!-- Main Engraved Title -->
+  <text x="425" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="bold" fill="url(#goldGrad)" text-anchor="middle" letter-spacing="8">
+    R-GERVEX
+  </text>
 
-> *"Si vis pacem, para bellum — In the digital realm, security is built before the siege begins."*
+  <!-- Divider Line -->
+  <line x1="220" y1="96" x2="630" y2="96" stroke="#8B0000" stroke-width="1.5"/>
+  <polygon points="425,91 430,96 425,101 420,96" fill="#D4AF37"/>
 
-Greetings. I am **Roman (`R-GerVex`)**, an Information Security & Automation specialist. Just as Roman engineers built enduring aqueducts, roads, and fortifications, I architect resilient scripts, system utilities, and defensive security tools.
+  <!-- Subtitle -->
+  <text x="425" y="125" font-family="'Courier New', monospace" font-size="14" fill="#CCCCCC" text-anchor="middle" letter-spacing="3">
+    INFORMATION SECURITY // SYSTEM AUTOMATION
+  </text>
 
-- 🛡️ **Current Mission:** Building an arsenal of security tools — from SSH intrusion analyzers to file integrity monitors.
-- ⚙️ **Craft:** Writing clean code in **Python** & **C++**, hardening **Linux** environments, and forging 3D visuals in **Blender**.
-- 📜 **Philosophy:** Precision, discipline, and complete understanding of how systems work beneath the surface.
-
----
-
-### ⚔️ ARSENAL // TECH STACK
-
-<div align="center">
-
-  <!-- Languages -->
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="C++" />
-  <img src="https://shields.io" alt="Linux" />
-  <img src="https://shields.io" alt="MySQL" />
-
-  <br/>
-
-  <!-- Web, Crypto & Tools -->
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="Cryptography" />
-  <img src="https://shields.io" alt="Blender" />
-  <img src="https://shields.io" alt="Git" />
-
-</div>
-
----
-
-### 📜 CHRONICLES // GITHUB ANALYTICS
-
-<div align="center">
-  <img height="165" src="https://vercel.app" alt="GitHub Stats" />
-  <img height="165" src="https://vercel.app" alt="Top Languages" />
-</div>
-
----
-
-### 🦅 LEGION CHANNELS // CONNECT
-
-<div align="center">
-  <a href="https://github.io" target="_blank">
-    <img src="https://shields.io" alt="Portfolio" />
-  </a>
-  <!-- Раскомментируй и вставь свой юзернейм, когда будешь готов -->
-  <!--
-  <a href="https://t.me" target="_blank">
-    <img src="https://shields.io" alt="Telegram" />
-  </a>
-  -->
-</div>
-
-<br/>
-
-<div align="center">
-  <sub><i>"Per aspera ad astra" — Built with discipline by R-GerVex</i></sub>
-</div>
-
+  <!-- Latin Motto -->
+  <text x="425" y="150" font-family="Georgia, serif" font-size="11" font-style="italic" fill="#D4AF37" text-anchor="middle" letter-spacing="2">
+    SI VIS PACEM, PARA BELLUM
+  </text>
+</svg>
