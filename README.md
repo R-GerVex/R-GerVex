@@ -33,8 +33,8 @@ Information Security and System Automation specialist. Focused on building pract
 
 | Status | Project | Scope & Stack |
 | :--- | :--- | :--- |
-| `DEPLOYED` | **SSH Bruteforce Analyzer** | Linux `auth.log` parsing, SQLite analytics, HTML incident reports (`Python`) |
-| `DEPLOYED` | **8GB VRAM System Optimizer** | Memory & NVMe paging optimization for constrained GPUs (`Batchfile`) |
+| `DEPLOYED` | **[SSH Bruteforce Analyzer](https://github.com/R-GerVex/ssh-bruteforce-analyzer)** | Linux `auth.log` parsing, SQLite analytics, HTML incident reports (`Python`) |
+| `DEPLOYED` | **[8GB VRAM System Optimizer](https://github.com/R-GerVex/victory-8gb-vram-optimizer)** | Memory & NVMe paging optimization for constrained GPUs (`Batchfile`) |
 | `BUILDING` | **R-GerVex Web Portfolio** | Personal portfolio & project hub (`HTML5`, `CSS3`, `JavaScript`) |
 | `PLANNED` | **SecureVault** | Local password & file encryption manager (`Python`, `AES-256`, `SQLite`) |
 | `PLANNED` | **SysGuard-FIM** | Real-time file integrity monitor (`C++`, `SHA-256`, `OS API`) |
