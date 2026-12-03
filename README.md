@@ -4,27 +4,22 @@
 ╔══════════════════════════════════════════════════════════════════╗
 ║                         R - G E R V E X                          ║
 ║           INFORMATION SECURITY  //  SYSTEM AUTOMATION            ║
-║                   "Si vis pacem, para bellum"                    ║
 ╚══════════════════════════════════════════════════════════════════╝
 ```
 
 </div>
 
----
+### ABOUT
 
-### 🏛️ DE ME // ABOUT
+Information Security and System Automation specialist. Focused on building practical defensive utilities, log analysis tools, and system optimization scripts.
 
-> *"In the digital realm, security is built before the siege begins."*
-
-Greetings. I am **Roman (`R-GerVex`)**, a specialist focused on Information Security and System Automation. Like Roman engineers who built reliable infrastructure and fortifications, I focus on writing clean, predictable scripts and defensive utilities.
-
-- 🛡️ **Focus:** Log forensics, intrusion detection, system hardening, and local security tools.
-- ⚙️ **Engineering:** Developing practical utilities in **Python** & **C++**, configuring **Linux** environments, and creating 3D assets in **Blender**.
-- 📜 **Approach:** Understanding how systems work at a low level rather than relying on black-box tools.
+- **Focus:** Log forensics, intrusion detection, system hardening, and local security tools.
+- **Engineering:** Writing clean code in **Python** and **C++**, configuring **Linux** environments, and creating 3D assets in **Blender**.
+- **Approach:** Understanding system internals at a low level rather than relying on black-box solutions.
 
 ---
 
-### ⚔️ ARSENAL // TECHNICAL STACK
+### TECHNICAL STACK
 
 | Domain | Technologies & Tools |
 | :--- | :--- |
@@ -34,7 +29,7 @@ Greetings. I am **Roman (`R-GerVex`)**, a specialist focused on Information Secu
 
 ---
 
-### 🦅 CAMPAIGNS // PROJECT ROADMAP
+### PROJECT ROADMAP
 
 | Status | Project | Scope & Stack |
 | :--- | :--- | :--- |
@@ -47,11 +42,7 @@ Greetings. I am **Roman (`R-GerVex`)**, a specialist focused on Information Secu
 
 ---
 
-### 📡 CHANNELS // CONNECT
+### CONNECT
 
-- 🌐 **Portfolio:** [r-gervex.github.io](https://github.io) *(In development)*
-- 💻 **GitHub:** [@R-GerVex](https://github.com)
-
-<div align="center">
-  <sub><i>"Per aspera ad astra" — R-GerVex</i></sub>
-</div>
+- **Portfolio:** [r-gervex.github.io](https://github.io) *(In development)*
+- **GitHub:** [@R-GerVex](https://github.com)
