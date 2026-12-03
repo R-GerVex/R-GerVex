@@ -44,5 +44,6 @@ Information Security and System Automation specialist. Focused on building pract
 
 ### CONNECT
 
-- **Portfolio:** [r-gervex.github.io](https://r-gervex.github.io) *(In development)*
+- **Portfolio:** [r-gervex.github.io](https://r-gervex.github.io)
 - **GitHub:** [@R-GerVex](https://github.com/R-GerVex)
+- **GMAIL:** [@R-GerVex](gaevufa1234567@gmail.com)
