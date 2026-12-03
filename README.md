@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="R-GerVex Imperial Banner" width="100%" />
+  <img src="https://githubusercontent.com" alt="R-GerVex Imperial Banner" width="100%" />
 </div>
 
 <br/>
